@@ -11,7 +11,10 @@ ros2 launch f1tenth_stack bringup_launch.py
 
 ## Visualizing the data
 
-After starting the car's systems you might want to be able to visualize the different data streams that are available. An easy and multiplatform way to do that is to is using [Foxglove](https://foxglove.dev/). Note that we have a team template in Foxglove. 
+After starting the car's systems you might want to be able to visualize the different data streams that are available. An easy and multiplatform way to do that is to is using [Foxglove](https://foxglove.dev/). Note that we have a team template in Foxglove. To be able to access the data you will need to start a `rosbridge` server using the following command:
+```
+ros2 launch rosbridge_server rosbridge_websocket_launch.xml 
+```
 
 ## Running code 
 

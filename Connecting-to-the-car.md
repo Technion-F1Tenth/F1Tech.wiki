@@ -1,4 +1,4 @@
-Connecting to the car is simple enough. You first need to connect to the same WiFi. Inside the lab and during competitions you can use the TP-LINK_07CC network. The password should be `f1tenth5`. 
+Connecting to the car is simple enough. You first need to connect to the same WiFi. Inside the lab and during competitions you can use the TP-LINK_07CC network. The password should be `39705297`. 
 
 Note: This WiFi doesn't have internet access due to Technion security policies. We're working on a better alternative but keep this in mind. **Under no circumstances should you connect the router using an Ethernet cable to get Internet access**.
 
